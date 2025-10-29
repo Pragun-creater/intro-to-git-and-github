@@ -1,0 +1,6 @@
+#include <stdio>
+
+int main(){ 
+printf("the first file i have created in git and diving in the world of ai and tech"); 
+return 0; 
+}
